@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071a2b"/>
+      <stop offset="50%" stop-color="#0d2b45"/>
+      <stop offset="100%" stop-color="#07324f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="28%" cy="54%" r="32%">
+      <stop offset="0%" stop-color="#00c3ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00c3ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff2e7a"/>
+      <stop offset="100%" stop-color="#d81b60"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect width="800" height="480" fill="url(#glow)"/>
+  <!-- Browser frame -->
+  <rect x="64" y="48" width="672" height="384" rx="20" fill="#091d2e" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2"/>
+  <!-- Top bar -->
+  <circle cx="96" cy="78" r="6" fill="#ff5f56"/>
+  <circle cx="118" cy="78" r="6" fill="#ffbd2e"/>
+  <circle cx="140" cy="78" r="6" fill="#27c93f"/>
+  <rect x="240" y="70" width="320" height="16" rx="8" fill="#13314a"/>
+  <!-- Mini Navbar -->
+  <text x="108" y="132" font-family="Poppins, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Port<tspan fill="#00abf0">folio</tspan></text>
+  <rect x="330" y="122" width="42" height="8" rx="4" fill="#00abf0"/>
+  <rect x="386" y="122" width="38" height="8" rx="4" fill="#64748b"/>
+  <rect x="438" y="122" width="36" height="8" rx="4" fill="#64748b"/>
+  <rect x="488" y="122" width="44" height="8" rx="4" fill="#64748b"/>
+  <rect x="602" y="114" width="90" height="24" rx="6" fill="url(#pink)"/>
+  <text x="647" y="130" font-family="Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#fff" text-anchor="middle">Download CV</text>
+  <!-- Blob + avatar placeholder -->
+  <path d="M210,175 C265,165 315,215 305,270 C295,325 235,345 185,320 C135,295 140,210 175,188 C187,180 198,177 210,175 Z" fill="#00abf0" fill-opacity="0.88"/>
+  <path d="M216,169 C273,159 323,210 312,268 C302,326 240,348 189,322 C137,296 144,205 180,182" fill="none" stroke="#e2f6ff" stroke-opacity="0.7" stroke-width="2"/>
+  <circle cx="228" cy="236" r="32" fill="#e2f6ff" fill-opacity="0.9"/>
+  <path d="M174,314 C180,278 205,268 228,268 C251,268 276,278 282,314" fill="#e2f6ff" fill-opacity="0.9"/>
+  <!-- Right text -->
+  <rect x="372" y="196" width="96" height="10" rx="5" fill="#94a3b8"/>
+  <text x="372" y="236" font-family="Poppins, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Vishal Kumeti</text>
+  <rect x="372" y="252" width="188" height="12" rx="6" fill="#00abf0"/>
+  <rect x="372" y="278" width="290" height="8" rx="4" fill="#475569"/>
+  <rect x="372" y="294" width="240" height="8" rx="4" fill="#334155"/>
+  <rect x="372" y="322" width="102" height="30" rx="7" fill="#00abf0"/>
+  <text x="423" y="341" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#071a2b" text-anchor="middle">Hire Me</text>
+  <rect x="488" y="322" width="108" height="30" rx="7" fill="none" stroke="#00abf0" stroke-width="1.8"/>
+  <text x="542" y="341" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#e2f6ff" text-anchor="middle">Contact Me</text>
+  <!-- Bottom stats bar -->
+  <line x1="108" y1="382" x2="692" y2="382" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="150" y="408" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#fff">4+</text>
+  <rect x="180" y="399" width="54" height="7" rx="3.5" fill="#64748b"/>
+  <text x="295" y="408" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#fff">4</text>
+  <rect x="314" y="399" width="60" height="7" rx="3.5" fill="#64748b"/>
+  <text x="440" y="408" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#fff">2</text>
+  <rect x="460" y="399" width="60" height="7" rx="3.5" fill="#64748b"/>
+  <text x="580" y="408" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#00abf0">100%</text>
+  <rect x="632" y="399" width="52" height="7" rx="3.5" fill="#64748b"/>
+</svg>

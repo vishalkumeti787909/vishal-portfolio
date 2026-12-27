@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071a2b"/>
+      <stop offset="100%" stop-color="#102c46"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="72%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#e91e63" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#e91e63" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3b" cx="25%" cy="75%" r="40%">
+      <stop offset="0%" stop-color="#00abf0" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00abf0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg3)"/>
+  <rect width="800" height="480" fill="url(#glow3)"/>
+  <rect width="800" height="480" fill="url(#glow3b)"/>
+  <!-- App Card -->
+  <rect x="160" y="56" width="480" height="368" rx="22" fill="#0a1f33" stroke="#00abf0" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="196" y="106" font-family="Poppins, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#ffffff">My Tasks</text>
+  <rect x="526" y="84" width="78" height="28" rx="14" fill="#00abf0" fill-opacity="0.18"/>
+  <text x="565" y="102" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#38bdf8" text-anchor="middle">2 / 4 Done</text>
+  <!-- Input bar -->
+  <rect x="196" y="128" width="332" height="44" rx="12" fill="#061422" stroke="#1e496b" stroke-width="1.5"/>
+  <text x="216" y="155" font-family="Segoe UI, sans-serif" font-size="14" fill="#64748b">Add a new study task...</text>
+  <rect x="538" y="128" width="66" height="44" rx="12" fill="#e91e63"/>
+  <text x="571" y="156" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">+ Add</text>
+  <!-- Task 1 (done) -->
+  <rect x="196" y="192" width="408" height="48" rx="12" fill="#102a42"/>
+  <rect x="214" y="206" width="20" height="20" rx="6" fill="#00abf0"/>
+  <path d="M219,216 L223,220 L230,211" fill="none" stroke="#061422" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="248" y="221" font-family="Segoe UI, sans-serif" font-size="14" fill="#94a3b8" text-decoration="line-through">Practice HTML &amp; CSS Flexbox</text>
+  <!-- Task 2 (done) -->
+  <rect x="196" y="248" width="408" height="48" rx="12" fill="#102a42"/>
+  <rect x="214" y="262" width="20" height="20" rx="6" fill="#00abf0"/>
+  <path d="M219,272 L223,276 L230,267" fill="none" stroke="#061422" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="248" y="277" font-family="Segoe UI, sans-serif" font-size="14" fill="#94a3b8" text-decoration="line-through">Push Portfolio Project to GitHub</text>
+  <!-- Task 3 -->
+  <rect x="196" y="304" width="408" height="48" rx="12" fill="#13314a" stroke="#00abf0" stroke-opacity="0.35" stroke-width="1"/>
+  <rect x="214" y="318" width="20" height="20" rx="6" fill="none" stroke="#00abf0" stroke-width="2"/>
+  <text x="248" y="333" font-family="Segoe UI, sans-serif" font-size="14" font-weight="500" fill="#f1f5f9">Build JavaScript DOM Mini Project</text>
+  <rect x="530" y="318" width="58" height="20" rx="10" fill="#e91e63" fill-opacity="0.22"/>
+  <text x="559" y="332" font-family="Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#ff74a4" text-anchor="middle">Priority</text>
+  <!-- Task 4 -->
+  <rect x="196" y="360" width="408" height="48" rx="12" fill="#13314a"/>
+  <rect x="214" y="374" width="20" height="20" rx="6" fill="none" stroke="#64748b" stroke-width="2"/>
+  <text x="248" y="389" font-family="Segoe UI, sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Explore Python AI Basics</text>
+</svg>
