@@ -129,43 +129,51 @@ const revealObserver = new IntersectionObserver(
 
 revealElements.forEach((el) => revealObserver.observe(el));
 
-/* ---------- 6. FORMSPREE CONTACT FORM SUBMISSION ---------- */
+/* ---------- 6. WEB3FORMS CONTACT FORM SUBMISSION ---------- */
 const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
 const submitBtn = document.getElementById("submitBtn");
+const submitBtnText = submitBtn.querySelector("span");
+const defaultSubmitLabel = submitBtnText ? submitBtnText.textContent : submitBtn.textContent;
 
 contactForm.addEventListener("submit", async (event) => {
   event.preventDefault();
 
-  const endpoint = contactForm.getAttribute("action");
-
-  // Friendly reminder if Formspree ID is still a placeholder
-  if (endpoint.includes("YOUR_FORM_ID")) {
-    formStatus.textContent =
-      "Almost ready! Replace YOUR_FORM_ID in index.html with your real Formspree Form ID to receive emails.";
-    formStatus.className = "form-status info";
-    return;
-  }
+  const endpoint = contactForm.getAttribute("action") || "https://api.web3forms.com/submit";
 
   submitBtn.disabled = true;
+  if (submitBtnText) {
+    submitBtnText.textContent = "Sending...";
+  } else {
+    submitBtn.textContent = "Sending...";
+  }
   formStatus.textContent = "Sending your message...";
   formStatus.className = "form-status info";
 
   try {
     const formData = new FormData(contactForm);
+    const payload = Object.fromEntries(formData.entries());
+
     const response = await fetch(endpoint, {
       method: "POST",
-      body: formData,
-      headers: { Accept: "application/json" }
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json"
+      },
+      body: JSON.stringify(payload)
     });
 
-    if (response.ok) {
+    const data = await response.json().catch(() => ({}));
+
+    if (response.ok && data.success === true) {
       formStatus.textContent = "Thank you! Your message has been sent successfully.";
       formStatus.className = "form-status success";
       contactForm.reset();
     } else {
       formStatus.textContent =
-        "Oops! Something went wrong. Please check your Formspree setup and try again.";
+        data && data.message
+          ? data.message
+          : "Something went wrong. Please try again.";
       formStatus.className = "form-status error";
     }
   } catch (error) {
@@ -174,6 +182,11 @@ contactForm.addEventListener("submit", async (event) => {
     formStatus.className = "form-status error";
   } finally {
     submitBtn.disabled = false;
+    if (submitBtnText) {
+      submitBtnText.textContent = defaultSubmitLabel;
+    } else {
+      submitBtn.textContent = defaultSubmitLabel;
+    }
   }
 });
 
